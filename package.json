@@ -80,7 +80,7 @@
     "lodash-es": "^4.17.21",
     "memoize-one": "^6.0.0",
     "normalize-wheel-es": "^1.2.0",
-    "vue-i18n": "^10.0.6"
+    "vue-i18n": "^11.4.22"
   },
   "keywords": [],
   "author": "",
